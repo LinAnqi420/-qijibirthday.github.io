@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>湛江市淇记食品店 - 官方网站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Microsoft YaHei,sans-serif}
+body{background:#fff6f6;color:#333}
+header{background:#d92c2c;color:#fff;padding:22px 0;text-align:center;font-size:26px;font-weight:700}
+nav{background:#b82222;text-align:center}
+nav a{color:#fff;text-decoration:none;padding:14px 22px;display:inline-block;font-size:16px}
+nav a:hover{background:#991a1a}
+.banner{background:#ffeaea;color:#a82020;text-align:center;padding:40px 20px;font-size:22px;font-weight:700}
+.container{max-width:1000px;margin:30px auto;padding:0 20px}
+.box{background:#fff;border-radius:12px;padding:25px;margin-bottom:25px;box-shadow:0 4px 10px rgba(0,0,0,.05)}
+h2{color:#d92c2c;margin-bottom:15px;border-left:6px solid #d92c2c;padding-left:10px}
+p{line-height:1.9;font-size:16px;color:#444;margin-bottom:10px}
+.product{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:15px}
+.product div{background:#fdf3f3;padding:18px;border-radius:8px;text-align:center}
+footer{background:#222;color:#fff;text-align:center;padding:25px;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>湛江市淇记食品店</header>
+<nav>
+<a href="#home">首页</a>
+<a href="#about">关于我们</a>
+<a href="#product">产品</a>
+<a href="#contact">联系我们</a>
+</nav>
+<div class="banner">品质食品 · 安全健康 · 诚信经营</div>
+
+<div class="container">
+<div class="box" id="home">
+<h2>首页</h2>
+<p>湛江市淇记食品店位于湛江万达广场，正规注册，资质齐全，主营预包装食品、保健食品、休闲食品，严格遵守食品安全法，为顾客提供安全、优质、放心食品。</p>
+</div>
+
+<div class="box" id="about">
+<h2>关于我们</h2>
+<p>本店已办理营业执照、食品经营许可证，经营规范、制度完善，坚持品质第一、客户至上，是湛江地区值得信赖的食品经营商家。</p>
+</div>
+
+<div class="box" id="product">
+<h2>产品中心</h2>
+<div class="product">
+<div>预包装食品</div>
+<div>休闲零食</div>
+<div>保健食品</div>
+<div>饮料饮品</div>
+</div>
+</div>
+
+<div class="box" id="contact">
+<h2>联系我们</h2>
+<p>地址：湛江经济技术开发区海滨大道中128号万达广场4、18号楼3623室</p>
+<p>经营范围：食品销售、预包装食品、保健食品</p>
+<p>资质齐全，合法经营，欢迎合作！</p>
+</div>
+</div>
+
+<footer>湛江市淇记食品店 版权所有 © 2026</footer>
+</body>
+</html>
